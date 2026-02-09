@@ -1,0 +1,241 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: sans-serif;
+}
+
+#nav-bar{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar-brand img {
+  height: 60px;      /* adjust this */
+  width: auto;       /* keeps aspect ratio */
+}
+
+
+.navbar{
+    background: linear-gradient(to right,#ef1717, #a7080a);
+    padding: 0 !important;
+}
+
+.navbar li a{
+    font-weight: 700;
+    font-size: 20px;
+    color: white;
+    padding: 10px;
+}
+
+#banner{
+    height: 90vh;
+    background: url(background.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}   
+
+#banner .btn{
+    padding: 15px 30px;
+    border-radius: 30;
+    font-size: 18px;
+    font-weight: 900;
+    transition: all .4s ease;
+}
+
+#banner h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  text-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+}
+
+#banner p {
+  max-width: 800px;
+  margin: 1rem auto 2rem;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #eaeaea;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.6);
+}
+
+#banner .btn-brand{
+    background-color: red;
+    color: aliceblue;
+    border: 3px solid red;
+}
+#banner .btn-brand:hover{
+    background-color: transparent;
+    border: 3px solid red;
+    color: red;
+}
+
+#about h2{
+    font: 55px;
+    font-weight: 1000;
+    color: red;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: black;
+}
+
+#about .btn-brand{
+    background-color: red;
+    color: aliceblue;
+    border: 3px solid red;
+}
+
+#about .btn-brand:hover{
+    background-color: transparent;
+    border: 3px solid red;
+    color: red;
+}
+
+img{
+    border-radius: 30px;
+    width: 100%;
+    height: auto;
+}
+
+section{
+    padding: 100px 0px;
+}
+
+#services h2{
+    font: 55px;
+    font-weight: 1000;
+    color: white;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: black;
+     text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+}
+
+#services p{
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #eaeaea;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.6);
+}
+.uwu{
+    height: 160px;
+    width: 200px;
+    border-radius: 15px;
+    padding: 5px;
+}
+
+#services {
+    background: url(bg.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#services img{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.glass-card {
+  background-color: rgba(255, 255, 255, 0.15) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+  color: #fff;
+}
+
+
+.glass-card .card-title,
+.glass-card .card-text {
+  text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+  font-weight: 500;
+}
+
+.glass-card .btn{
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    transition: all .4s ease;
+}
+
+.glass-card .btn:hover{
+    background-color: #0b0f1a;
+    color: white;
+}
+
+.glass-card h5, .glass-card p{
+    color: white;
+    font-weight: 300;
+}
+
+#footer {
+  background: linear-gradient(135deg, #0b0f1a, #111827);
+  color: #ccc;
+  padding: 60px 0 20px;
+}
+
+.footer-logo {
+  height: 40px;
+}
+
+.footer-title {
+  color: #fff;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #ccc;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #facc15; /* LoL gold */
+}
+
+.footer-socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.footer-socials a:hover {
+  background: #facc15;
+  color: #000;
+}
+
+#footer hr {
+  border-color: rgba(255,255,255,0.1);
+}
+
+.footer-bottom {
+  font-size: 14px;
+  color: #aaa;
+}
+
+#footer img{
+    height: 100px;
+    width: auto;
+}
